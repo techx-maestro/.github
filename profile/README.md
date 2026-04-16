@@ -4,10 +4,10 @@
 
 # TechX Maestro
 
-**Cyberpunk homelab + audio command platforms.**
-Built for people who run their own infrastructure and refuse to compromise.
+**Where innovation meets expertise.**
+A symphony of technical solutions for individuals and small business.
 
-[techxmaestro.com](https://techxmaestro.com) · `support@techxmaestro.com`
+Owen Sound, ON · [techxmaestro.com](https://techxmaestro.com) · `support@techxmaestro.com`
 
 ![cyan](https://img.shields.io/badge/-%2300B7FF?style=flat-square)
 ![violet](https://img.shields.io/badge/-%23B986F2?style=flat-square)
@@ -17,45 +17,67 @@ Built for people who run their own infrastructure and refuse to compromise.
 
 ---
 
-## 🛰  HCC — Homelab Command Center
+## What we do
 
-A vertically integrated stack for running a serious homelab and high-end home theater. Every piece talks to every other piece.
+A full-stack tech services company. Hardware, software, networks, security, and everything in between — handled end-to-end, in-house.
 
-### Public
+| | |
+|---|---|
+| 🛠 **IT Management** | System maintenance, network monitoring, backups, security. We keep operations smooth and minimize downtime. |
+| 🔌 **Install · Repair · Setup** | Hardware, software, and network installation done end-to-end. |
+| 💻 **Development** | Custom software, web, and applications, tailored to your business — and you own the code. |
+| 🎨 **Design** | Logos, interfaces, branding, product design. Crafted to inspire and deliver results. |
+| 🧬 **Customization** | Custom PCs, smart home, audio/video installs, vehicle integration, advanced lighting. Built exactly how you need it. |
+| 🧠 **Consulting & Training** | Strategic technology guidance. Team skill enhancement and process optimization. |
+| 💾 **Local Hosting & Backup** | Reliable, secure local hosting and data backup. Your data stays in your control. |
+| 🛡 **Security** | Network security, encryption, surveillance, threat monitoring. Digital and physical coverage. |
+
+**24/7 dedicated support · 4 plans to fit any need · 100% in-house expertise**
+
+[Make an appointment →](https://techxmaestro.com/contact/)
+
+---
+
+## What we ship
+
+This GitHub org publishes the working source for TechX Maestro's products and platforms — code we use ourselves, refined enough to share.
+
+### 🛰 HCC — Homelab Command Center
+A vertically integrated platform for serious homelabs and high-end home theater. Every piece talks to every other piece.
 
 | Repo | What it is |
 |---|---|
 | **[homelab-network](https://github.com/techx-maestro/homelab-network)** | MikroTik RB3011 + Dell PowerEdge homelab — RouterOS 7.22, VLAN segmentation, CAPsMAN WiFi, Pi-hole + Unbound, WireGuard, full Grafana observability stack. |
 | **[hcc-dashboard](https://github.com/techx-maestro/hcc-dashboard)** | The Homelab Command Center web dashboard. Multi-page nav, hardened auth, integrates with every other HCC service. |
-| **[hcc-spotify-bridge](https://github.com/techx-maestro/hcc-spotify-bridge)** | Stable Spotify Connect bridge for high-end audio. librespot supervisor + HTTP/WS API. No bullshit. |
-| **[hcc-nad-rs232](https://github.com/techx-maestro/hcc-nad-rs232)** | RS-232 + IR control bridge for the NAD T748v2 AVR. HTTP / WebSocket API + 71-command IR relay. Open-source for any T748v2 owner. |
-| **[hcc-android](https://github.com/techx-maestro/hcc-android)** | HCC mobile + Wear OS — bio-login, Gotify push, FEED tile, NAD remote at the wrist. |
+| **[hcc-spotify-bridge](https://github.com/techx-maestro/hcc-spotify-bridge)** | Stable Spotify Connect bridge for high-end audio. librespot supervisor + HTTP/WS API. |
+| **[hcc-nad-rs232](https://github.com/techx-maestro/hcc-nad-rs232)** | RS-232 + IR control bridge for the NAD T748v2 AVR. HTTP / WebSocket API + 71-command IR relay. Open for any T748v2 owner. |
+| **[hcc-android](https://github.com/techx-maestro/hcc-android)** | HCC mobile + Wear OS — bio-login, push notifications, NAD remote at the wrist. |
 
 ### In development
-
-- **HCC Control** — PySide6 native Linux desktop app merging the dashboard, Serina, and the NAD remote into a single window.
-- **Serina** — on-host British AI agent (Qwen 7B, Ollama) wired into the entire homelab telemetry surface. Persistent memory, LAN-only, zero cloud.
-- **TechX OS** — Fedora bootc distro packaging the full HCC stack as immutable images. Intel + NVIDIA variants.
+- **HCC Control** — PySide6 native Linux desktop app merging the dashboard, AI agent, and remote into a single window
+- **Serina** — on-host British AI agent wired into full homelab telemetry. Persistent memory, LAN-only, zero cloud
+- **TechX OS** — Fedora bootc distro packaging the full stack as immutable images
+- **VoxLounge** — modern video chat platform (LiveKit + Node.js)
 
 ---
 
-## 🎨  Design language
+## Design language
 
-Everything HCC ships in the same visual language:
+Everything we ship runs the same visual contract:
 - **Cyan-dominant cyberpunk** — `#00B7FF` primary, `#B986F2` violet accent, `#FF00B2` magenta as a single warm focal point
-- **Dark, glow, no skeuomorphism** — JARVIS-clean stat panels, transparent backgrounds, opacity-gradient line graphs
-- **Fast and offline-first** — services stay on the LAN, no telemetry phoned home, no SaaS dependencies
+- **Dark, glow, no skeuomorphism** — JARVIS-clean panels, transparent backgrounds, opacity-gradient line graphs
+- **Fast and offline-first** — services stay on the LAN; no telemetry phoned home, no SaaS dependencies
 
 ---
 
-## 📜  Licensing
+## Licensing
 
-All TechX Maestro repos ship a **proprietary license** + `NOTICE.md` covering trademarks (TechX Maestro, HCC, Serina, Nigel, TechX OS, VoxLounge). Code is published for transparency and for owners of compatible hardware to inspect / adapt.
+All TechX Maestro repos ship a **proprietary license** + `NOTICE.md` covering trademarks (TechX Maestro, HCC, Serina, Nigel, TechX OS, VoxLounge). Code is published for transparency and for owners of compatible hardware to inspect or adapt.
 
-For commercial licensing, integration support, or anything outside the LICENSE terms, email **support@techxmaestro.com**.
+For commercial licensing, integration support, custom builds, or anything outside the LICENSE terms, email **support@techxmaestro.com**.
 
 ---
 
 <div align="center">
-<sub>© 2026 TechX Maestro · A cyberpunk homelab platform · <a href="https://techxmaestro.com">techxmaestro.com</a></sub>
+<sub>© 2026 TechX Maestro · Owen Sound, ON · <a href="https://techxmaestro.com">techxmaestro.com</a></sub>
 </div>
