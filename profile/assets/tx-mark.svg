@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="glowMag" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowCyan" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- rounded-square background -->
+  <rect x="16" y="16" width="480" height="480" rx="84" ry="84" fill="#030610"/>
+
+  <!-- corner crosshairs -->
+  <g stroke="#00D4FF" stroke-width="4" fill="none" opacity="0.85">
+    <path d="M 54  86  L 54  54  L 86  54"/>
+    <path d="M 426 54  L 458 54  L 458 86"/>
+    <path d="M 458 426 L 458 458 L 426 458"/>
+    <path d="M 86  458 L 54  458 L 54  426"/>
+  </g>
+
+  <!-- magenta T (filled glyph, slab serif feel) -->
+  <g filter="url(#glowMag)" fill="#FF00B2">
+    <!-- T crossbar -->
+    <rect x="96"  y="138" width="180" height="44"/>
+    <!-- T stem -->
+    <rect x="170" y="138" width="44"  height="220"/>
+  </g>
+
+  <!-- cyan X (two crossed bars) -->
+  <g filter="url(#glowCyan)" fill="#00D4FF">
+    <!-- descending  \  -->
+    <polygon points="260,138 296,138 438,358 402,358"/>
+    <!-- ascending   /  -->
+    <polygon points="402,138 438,138 296,358 260,358"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="256" y="420" text-anchor="middle"
+        font-family="monospace" font-size="30" font-weight="700"
+        letter-spacing="8" fill="#E6F2FF">TECHX MAESTRO</text>
+</svg>
