@@ -49,15 +49,19 @@ A vertically integrated platform for serious homelabs and high-end home theater.
 |---|---|
 | **[homelab-network](https://github.com/techx-maestro/homelab-network)** | MikroTik RB3011 + Dell PowerEdge homelab — RouterOS 7.22, VLAN segmentation, CAPsMAN WiFi, Pi-hole + Unbound, WireGuard, full Grafana observability stack. |
 | **[hcc-dashboard](https://github.com/techx-maestro/hcc-dashboard)** | The Homelab Command Center web dashboard. Multi-page nav, hardened auth, integrates with every other HCC service. |
+| **[hcc-observatory](https://github.com/techx-maestro/hcc-observatory)** | Visual showcase of the HCC ecosystem — 7 Grafana dashboards, web + Android + Pi-hole theme screenshots, architecture deep-dives, design contract. |
 | **[hcc-spotify-bridge](https://github.com/techx-maestro/hcc-spotify-bridge)** | Stable Spotify Connect bridge for high-end audio. librespot supervisor + HTTP/WS API. |
 | **[hcc-nad-rs232](https://github.com/techx-maestro/hcc-nad-rs232)** | RS-232 + IR control bridge for the NAD T748v2 AVR. HTTP / WebSocket API + 71-command IR relay. Open for any T748v2 owner. |
 | **[hcc-android](https://github.com/techx-maestro/hcc-android)** | HCC mobile + Wear OS — bio-login, push notifications, NAD remote at the wrist. |
 
+### Now shipping (private source)
+- **HCC Control** — PySide6 native Linux desktop app. Embedded sub-apps for every HCC domain (PI-HOLE, SERVERS, NETWORK, AI, CONTROL CENTER, MONITOR, EXTRAS), full NAD remote, Spotify controller, Serina chat pane, Nigel companion sprite.
+- **Serina** — on-host British AI agent. Qwen 7B via Ollama, persistent SQLite memory, Nigel companion, thermal-guarded GPU, layered backup defense. LAN-only, zero cloud.
+
 ### In development
-- **HCC Control** — PySide6 native Linux desktop app merging the dashboard, AI agent, and remote into a single window
-- **Serina** — on-host British AI agent wired into full homelab telemetry. Persistent memory, LAN-only, zero cloud
-- **TechX OS** — Fedora bootc distro packaging the full stack as immutable images
-- **VoxLounge** — modern video chat platform (LiveKit + Node.js)
+- **TechX OS** — Fedora bootc atomic distro packaging the full stack as immutable images. Phase 0b proof (`:intel` image on ghcr.io + VM trial) live; Phase 1 TX1Y4 MVP next.
+- **VoxLounge** — modern video chat platform (LiveKit + Node.js).
+- **HCC Keyboard** — custom Qt6 on-screen keyboard for touch panels, HCC-integrated media/Spotify/NAD/Serina keys.
 
 ---
 
