@@ -1,45 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 460" width="460" height="460">
   <defs>
-    <filter id="glowMag" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="glowCyan" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
   </defs>
 
-  <!-- rounded-square background -->
-  <rect x="16" y="16" width="480" height="480" rx="84" ry="84" fill="#030610"/>
+  <!-- Rounded-square dark panel -->
+  <rect x="0" y="0" width="460" height="460" rx="72" fill="#000000"/>
+  <rect x="4" y="4" width="452" height="452" rx="68" fill="none" stroke="#1a2d55" stroke-width="2"/>
 
-  <!-- corner crosshairs -->
-  <g stroke="#00D4FF" stroke-width="4" fill="none" opacity="0.85">
-    <path d="M 54  86  L 54  54  L 86  54"/>
-    <path d="M 426 54  L 458 54  L 458 86"/>
-    <path d="M 458 426 L 458 458 L 426 458"/>
-    <path d="M 86  458 L 54  458 L 54  426"/>
+  <!-- Corner HUD brackets — HCC signature detail -->
+  <g stroke="#00d4ff" stroke-width="3" fill="none" opacity="0.55">
+    <path d="M 42 82 L 42 42 L 82 42"/>
+    <path d="M 378 42 L 418 42 L 418 82"/>
+    <path d="M 418 378 L 418 418 L 378 418"/>
+    <path d="M 82 418 L 42 418 L 42 378"/>
   </g>
 
-  <!-- magenta T (filled glyph, slab serif feel) -->
-  <g filter="url(#glowMag)" fill="#FF00B2">
-    <!-- T crossbar -->
-    <rect x="96"  y="138" width="180" height="44"/>
-    <!-- T stem -->
-    <rect x="170" y="138" width="44"  height="220"/>
+  <!-- T (magenta) — flat top + descending stem -->
+  <g filter="url(#glow)">
+    <rect x="90"  y="150" width="140" height="34" fill="#FF00B2"/>
+    <rect x="143" y="150" width="34"  height="170" fill="#FF00B2"/>
   </g>
 
-  <!-- cyan X (two crossed bars) -->
-  <g filter="url(#glowCyan)" fill="#00D4FF">
-    <!-- descending  \  -->
-    <polygon points="260,138 296,138 438,358 402,358"/>
-    <!-- ascending   /  -->
-    <polygon points="402,138 438,138 296,358 260,358"/>
+  <!-- X (cyan) — two crossing diagonals, right side extends into chevron point -->
+  <g filter="url(#glow)" stroke="#00d4ff" stroke-width="34" stroke-linecap="square" fill="none">
+    <line x1="246" y1="150" x2="380" y2="320"/>
+    <line x1="380" y1="150" x2="246" y2="320"/>
   </g>
 
-  <!-- wordmark -->
-  <text x="256" y="420" text-anchor="middle"
-        font-family="monospace" font-size="30" font-weight="700"
-        letter-spacing="8" fill="#E6F2FF">TECHX MAESTRO</text>
+  <!-- Brand wordmark — small, tight, letter-spaced -->
+  <text x="230" y="392" text-anchor="middle"
+        fill="#99aad0"
+        font-family="'JetBrains Mono', 'Fira Code', monospace"
+        font-weight="700" font-size="18" letter-spacing="5">TECHX MAESTRO</text>
 </svg>
